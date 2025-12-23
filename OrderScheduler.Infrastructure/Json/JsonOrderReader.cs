@@ -10,7 +10,7 @@ namespace OrderScheduler.Infrastructure.Json
         {
             var orderEntities = new Dictionary<string, OrderEntity>();
 
-            using (var streamReader = new StreamReader(@"C:\Users\gbase\source\repos\OrderScheduler\OrderScheduler\Data\coding-assigment-orders.json"))
+            using (var streamReader = new StreamReader(@".\OrderScheduler\Data\coding-assigment-orders.json"))
             {
                 string json = streamReader.ReadToEnd();
                 orderEntities = JsonConvert.DeserializeObject<Dictionary<string, OrderEntity>>(json) ?? new Dictionary<string, OrderEntity>();
