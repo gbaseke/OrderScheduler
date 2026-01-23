@@ -37,7 +37,7 @@ namespace OrderScheduler
                     case "Q":
                         return;
                     case "3":
-                        Console.WriteLine("hello world");
+                        Console.WriteLine("Hello world");
                         break;
                     default:
                         Console.WriteLine("Invalid option.");
