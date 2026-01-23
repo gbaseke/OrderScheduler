@@ -18,6 +18,8 @@ namespace OrderScheduler
             var itineraryQuery = new GetItineraryListQuery();
             var itineraries = mediator.Send(itineraryQuery).Result;
 
+            Console.WriteLine("Order scheduler");
+
             itineraries.ForEach(d =>
             {
                 Console.WriteLine(d.ToString());
