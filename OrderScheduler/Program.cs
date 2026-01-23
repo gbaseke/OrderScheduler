@@ -40,7 +40,7 @@ namespace OrderScheduler
                         Console.WriteLine("Hello world");
                         break;
                     default:
-                        Console.WriteLine("Invalid option.");
+                        Console.WriteLine("Invalid option selected.");
                         break;
                 }
 
