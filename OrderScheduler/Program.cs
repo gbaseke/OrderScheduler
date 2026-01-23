@@ -21,6 +21,7 @@ namespace OrderScheduler
                 Console.WriteLine("Order scheduler");
                 Console.WriteLine("1) Orders");
                 Console.WriteLine("2) Quit");
+                Console.WriteLine("3) Hello world");
                 Console.Write("Select option: ");
 
                 var input = Console.ReadLine()?.Trim();
@@ -35,6 +36,9 @@ namespace OrderScheduler
                     case "q":
                     case "Q":
                         return;
+                    case "3":
+                        Console.WriteLine("Hello world");
+                        break;
                     default:
                         Console.WriteLine("Invalid option.");
                         break;
